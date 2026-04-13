@@ -1,0 +1,158 @@
+/* Core Theme Colors */
+:root[b-d64v3vdxpg] {
+    --navy-dark: #0a192f;
+    --navy-light: #112240;
+    --gold: #ffd700;
+    --gold-dim: #cca800;
+    --white-text: #e6f1ff;
+    --ocean-blue: #0077be;
+}
+
+.naval-portfolio[b-d64v3vdxpg] {
+    background-color: var(--navy-dark);
+    color: var(--white-text);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    padding: 2rem;
+    box-sizing: border-box;
+}
+
+/* Hero Section */
+.hero-section[b-d64v3vdxpg] {
+    text-align: center;
+    padding: 3rem 0;
+}
+
+.profile-container[b-d64v3vdxpg] {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 1.5rem;
+    border-radius: 50%;
+    border: 4px solid var(--gold);
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+}
+
+.profile-img[b-d64v3vdxpg] {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.captain-name[b-d64v3vdxpg] {
+    color: var(--gold);
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.captain-title[b-d64v3vdxpg] {
+    color: #8892b0;
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+/* Common Section Styles */
+.deck-plate[b-d64v3vdxpg] {
+    background-color: var(--navy-light);
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    border-top: 3px solid var(--ocean-blue);
+    box-shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.7);
+}
+
+.section-header h3[b-d64v3vdxpg] {
+    color: var(--white-text);
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+.gold-line[b-d64v3vdxpg] {
+    border: 0;
+    height: 2px;
+    background-color: var(--gold);
+    width: 50px;
+    margin: 0.5rem 0 1.5rem 0;
+}
+
+.about-section p[b-d64v3vdxpg] {
+    line-height: 1.6;
+    font-size: 1.1rem;
+    color: #a8b2d1;
+}
+
+/* Projects Grid */
+.project-grid[b-d64v3vdxpg] {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.project-card[b-d64v3vdxpg] {
+    background-color: rgba(14, 52, 109, 0.7);
+    border: 1px solid #233554;
+    border-radius: 6px;
+    padding: 1.5rem;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover[b-d64v3vdxpg] {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+}
+
+.card-icon[b-d64v3vdxpg] {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.project-card h4[b-d64v3vdxpg] {
+    color: var(--white-text);
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.project-card p[b-d64v3vdxpg] {
+    color: #a8b2d1;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+}
+
+/* Tech Badges */
+.tech-stack[b-d64v3vdxpg] {
+    margin-bottom: 1.5rem;
+}
+
+.badge[b-d64v3vdxpg] {
+    background-color: #2d5792;
+    color: var(--gold);
+    font-size: 0.8rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    margin-right: 0.5rem;
+    border: 1px solid var(--gold-dim);
+}
+
+/* Navigation Buttons */
+.btn-navigate[b-d64v3vdxpg] {
+    display: inline-block;
+    background-color: transparent;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-navigate:hover[b-d64v3vdxpg] {
+    background-color: var(--gold);
+    color: var(--navy-dark);
+}

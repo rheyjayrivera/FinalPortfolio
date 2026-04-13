@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RJAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3815748d2cec026bce73203680f6812a03f1819c")]
 [assembly: System.Reflection.AssemblyProductAttribute("RJAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RJAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

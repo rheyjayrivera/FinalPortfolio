@@ -1,11 +1,65 @@
 ﻿@page "/"
+@page "/portfolio"
 
-<PageTitle>Home</PageTitle>
+<PageTitle>Naval Portfolio</PageTitle>
 
-<h1>Hello, This is my Resume!</h1>
+<div class="naval-portfolio">
+    <header class="hero-section">
+        <div class="profile-container">
+            <img src="images/adam.jpeg.jpg" alt="Profile Picture" class="profile-img" />
+        </div>
+        <h1 class="captain-name">Rhey Jay Rivera</h1>
+        <h2 class="captain-title">Full Stack Navigator & Developer</h2>
+    </header>
 
-Welcome to my resume page. Here, you'll find information about my background, education, work experience, and other relevant details.
- Feel free to explore and learn more about me. If you have any questions or would like to connect, please don't hesitate to reach out!
+    <section class="about-section deck-plate">
+        <div class="section-header">
+            <h3>About Me</h3>
+            <hr class="gold-line" />
+        </div>
+        <p>
+            Good Day! I am a passionate Full Stack Developer navigating the complex waters of modern web development. 
+            With a steady hand on the wheel and an eye on the horizon, I specialize in building robust, scalable 
+            applications using Blazor and .NET. When I'm not writing code, I'm charting new territories in software architecture.
+        </p>
+    </section>
 
-<p><a href="/Resume" class="btn btn-primary">View Resume</a></p>
+    <section class="projects-section deck-plate">
+        <div class="section-header">
+            <h3>Fleet of Accomplishments</h3>
+            <hr class="gold-line" />
+        </div>
+        
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="card-icon"></div>
+                <h4>Real-Time Comm-Link (Chatbox)</h4>
+                <p>A high-speed maritime communication hub built to handle real-time messages across the fleet. Features instant delivery and user presence tracking.</p>
+                <div class="tech-stack">
+                    <span class="badge">HTML</span>
+                    <span class="badge">CSS</span>
+                    <span class="badge">JavaScript</span>
+                    <span class="badge">PHP</span>
+                    <span class="badge">XML</span>
+                    <span class="badge">JSON</span>
+                </div>
+                <a href="/chatbox" class="btn-navigate">Set Sail</a>
+            </div>
 
+            <div class="project-card">
+                <div class="card-icon"></div>
+                <h4>Navigational Calculator</h4>
+                <p>A full-stack computation engine designed for complex operations. Built with a responsive frontend and a secure backend API for heavy lifting.</p>
+                <div class="tech-stack">
+                    <span class="badge">JSON</span>
+                    <span class="badge">HTML</span>
+                    <span class="badge">CSS</span>
+                    <span class="badge">JavaScript</span>
+                    <span class="badge">PHP</span>
+                    <span class="badge">XML</span>
+                </div>
+                <a href="/calculator" class="btn-navigate">Calculate Course</a>
+            </div>
+        </div>
+    </section>
+</div>
