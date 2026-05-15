@@ -158,8 +158,6 @@ C:\Users\JK\Documents\RJPORTFOLIO\RJAPI\obj\Debug\net10.0\compressed\hs52hefgcj-
 C:\Users\JK\Documents\RJPORTFOLIO\RJAPI\obj\Debug\net10.0\compressed\4lbuaa5265-{0}-63fj8s7r0e-63fj8s7r0e.gz
 C:\Users\JK\Documents\RJPORTFOLIO\RJAPI\obj\Debug\net10.0\compressed\6vnxhfbqhr-{0}-0j3bgjxly4-0j3bgjxly4.gz
 C:\Users\JK\Documents\RJPORTFOLIO\RJAPI\obj\Debug\net10.0\compressed\84ddedfznj-{0}-abdmv1u4y3-abdmv1u4y3.gz
-C:\Users\JK\Documents\RJPORTFOLIO\RJAPI\obj\Debug\net10.0\compressed\3j593spd3x-{0}-b9228eflpl-b9228eflpl.gz
-C:\Users\JK\Documents\RJPORTFOLIO\RJAPI\obj\Debug\net10.0\compressed\7yjcrvsmml-{0}-2tj1sjhksk-2tj1sjhksk.gz
 C:\Users\JK\Documents\RJPORTFOLIO\RJAPI\obj\Debug\net10.0\staticwebassets.build.json
 C:\Users\JK\Documents\RJPORTFOLIO\RJAPI\obj\Debug\net10.0\staticwebassets.build.json.cache
 C:\Users\JK\Documents\RJPORTFOLIO\RJAPI\obj\Debug\net10.0\staticwebassets.development.json
@@ -173,3 +171,5 @@ C:\Users\JK\Documents\RJPORTFOLIO\RJAPI\obj\Debug\net10.0\ref\RJAPI.dll
 C:\Users\JK\Documents\RJPORTFOLIO\RJAPI\obj\Debug\net10.0\scopedcss\Components\Pages\Home.razor.rz.scp.css
 C:\Users\JK\Documents\RJPORTFOLIO\RJAPI\obj\Debug\net10.0\compressed\svpfjndvih-{0}-jubrgwffly-jubrgwffly.gz
 C:\Users\JK\Documents\RJPORTFOLIO\RJAPI\obj\Debug\net10.0\compressed\10ht99iwhe-{0}-jubrgwffly-jubrgwffly.gz
+C:\Users\JK\Documents\RJPORTFOLIO\RJAPI\obj\Debug\net10.0\compressed\3j593spd3x-{0}-ej96puwv3k-ej96puwv3k.gz
+C:\Users\JK\Documents\RJPORTFOLIO\RJAPI\obj\Debug\net10.0\compressed\7yjcrvsmml-{0}-cj5793hgrt-cj5793hgrt.gz
